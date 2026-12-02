@@ -4,7 +4,7 @@
 
 **Единая панель для Windows: Flowseal Zapret + AmneziaWG / WARP + VLESS + Steer + Hosts (60+) / DoH**
 
-[![Release](https://img.shields.io/badge/Release-v1.0.40-2563EB?style=for-the-badge)](https://github.com/sakleam1414/ZapretBridge/releases/latest)
+[![Release](https://img.shields.io/badge/Release-v1.0.41-2563EB?style=for-the-badge)](https://github.com/sakleam1414/ZapretBridge/releases/latest)
 [![Platform](https://img.shields.io/badge/Windows-10%20%2F%2011%20(x64)-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/sakleam1414/ZapretBridge/releases/latest)
 [![Flowseal](https://img.shields.io/badge/Zapret%20Flowseal-v1.10.4-10B981?style=for-the-badge)](https://github.com/Flowseal/zapret-discord-youtube)
 [![Python](https://img.shields.io/badge/Python-3.12%2B-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/)
@@ -21,8 +21,9 @@
 
 ---
 
-## 🔥 Что нового в v1.0.40
+## 🔥 Что нового в v1.0.41
 
+- **🛠️ Исправлен графический установщик `ZapretBridge_Setup.exe`:** в релиз `v1.0.40` пакет `customtkinter` не попал при сборке, из-за чего окно установщика завершалось ошибкой `Для GUI-установщика требуется customtkinter`. Установщик пересобран с `customtkinter` и `Pillow`, а в `build/ZapretBridge_Setup.spec` добавлена защита от сборки без GUI-зависимостей.
 - **🎬 Интеграция и витрина партнёра [SakleaW2](https://github.com/sakleam1414) (`v1.1.21`):**
   - В каталог **Steer** и список программ добавлен пресет **SakleaW2 (`SakleaW2.exe`)** — кино- и аниме-браузер направляется через **WARP** или **VLESS** в 1 клик (а также через быструю кнопку `+ SakleaW2.exe`).
   - На **Дашборде** сразу под блоком *«Активные независимые модули и сеть»* добавлена компактная карточка партнёра с живыми превью интерфейса и интерактивной модалкой подробностей.
@@ -109,7 +110,7 @@ $env:ZB_ONEDIR = "0"
 python -m PyInstaller --noconfirm --workpath build/ZapretBridge ZapretBridge.spec
 
 # 3. Графический установщик ZapretBridge_Setup.exe
-python -m PyInstaller --noconfirm --workpath build/ZapretBridge_Setup --distpath . build/ZapretBridge_Setup.spec
+uv run --offline --with customtkinter --with pyinstaller --with pillow python -m PyInstaller --noconfirm --clean --workpath build/ZapretBridge_Setup --distpath . build/ZapretBridge_Setup.spec
 ```
 
 ### Основные файлы проекта
