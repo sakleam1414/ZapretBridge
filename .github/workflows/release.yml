@@ -21,9 +21,10 @@ jobs:
           name: "ZapretBridge ${{ github.ref_name }}"
           body: |
             ### ZapretBridge ${{ github.ref_name }}
+            - **🛡️ Надёжное обновление и установка без ошибки `Could not load PyInstaller's embedded PKG archive`:** добавлена проверка `Content-Length`, PE-заголовка и встроенного PKG-архива PyInstaller перед заменой `.exe`, загрузка через временный `.part` с 3 попытками, ожидание выгрузки процессов, атомарная замена (`.tmp → os.replace`) в установщике и откат `.bak` при обновлении portable-версии.
             - **✨ Мой набор Hosts (Свои сайты и Parsec):** новый блок на странице **Hosts** для добавления любых доменов или URL (`parsec.app`, `builds.parsec.app` и др.) с выбором `Smart IP` или своего IPv4, проверкой в `GeoHide/malw`, 1-клик чипом **🖥️ + Parsec** и авто-применением в системный `hosts`.
-            - **⭐ Отдельный набор Parsec и 60 наборов Hosts (+26 новых):** `Parsec (Удалённый ПК и кооп)` вынесен из скрытых списков в отдельный набор в игровой категории, а готовая база расширена с 34 до **60** проверенных наборов из GeoHide / malw без `0.0.0.0` (Google Flow / Stitch / NotebookLM, ElevenMusic, OpenAI Arena / Search CDN, Anthropic Console/MCP, JetBrains Space, Autodesk/CGTrader/Yeggi, DeepL Pro, Windsurf/Trae, Deezer HiFi, Supercell Store/ID, Xbox Design Lab, ProMods/MiSTer FPGA, Tuta, FMHY, iPerf3/DNS Speedtest, Xiaomi EU, Dyson, Windguru, Bike24/Bike-Components и др.) + фильтр `✨ Новинки (26)`.
-            - Плюс всё из `v1.0.35–v1.0.37`: автоприменение тумблеров маршрутизации без лишних кнопок, выбор туннеля WARP в 1 клик, кнопка уведомлений 🔔 «Что нового» и плавный снег / трактор до 240 Гц VSync.
+            - **⭐ Отдельный набор Parsec и 60 наборов Hosts (+26 новых):** `Parsec (Удалённый ПК и кооп)` вынесен в отдельный набор в игровой категории, а база расширена с 34 до **60** проверенных наборов из GeoHide / malw без `0.0.0.0` + фильтр `✨ Новинки (26)`.
+            - Плюс всё из `v1.0.35–v1.0.37`: автоприменение тумблеров маршрутизации, выбор туннеля WARP в 1 клик, кнопка уведомлений 🔔 и плавный снег / трактор до 240 Гц VSync.
           files: |
             ZapretBridge.exe
             ZapretBridge_Setup.exe
