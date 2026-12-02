@@ -21,10 +21,9 @@ jobs:
           name: "ZapretBridge ${{ github.ref_name }}"
           body: |
             ### ZapretBridge ${{ github.ref_name }}
-            - **Hosts — 34 набора обходов (ФНС убрана) + плавные сворачиваемые категории ⌄:** убрана карточка `ФНС (nalog.ru)`, добавлены **+16 новых наборов** (ИИ, видео/3D, базы данных, Tailscale/TeamViewer, приватность, электроника, FMHY/Scribd, спорт, маркеты, Guilded, Eneba/G2A, Chess.com, поиск/платежи/умный дом) с плавным открытием категорий вниз.
-            - **Автоприменение тумблеров маршрутизации (Discord и др.):** нажатие сразу сохраняет и применяет правила с кратким индикатором загрузки на строке — лишняя синяя кнопка `✓ Применить` и верхние плашки убраны.
-            - **Выбор туннеля WARP курсором в 1 клик:** кнопка **▶ Выбрать** и клик по строке **WARP-1 / WARP-2 / WARP-3** мгновенно переключают трафик без перезапуска Steer.
-            - Плюс всё из `v1.0.32–v1.0.34`: кнопка уведомлений 🔔 «Что нового», плавный снег и трактор до 240 Гц VSync, выбор `.exe` для WARP.
+            - **✨ Мой набор Hosts (Свои сайты и Parsec):** новый блок на странице **Hosts** для добавления любых доменов или URL (`parsec.app`, `builds.parsec.app` и др.) с выбором `Smart IP` или своего IPv4, проверкой в `GeoHide/malw`, 1-клик чипом **🖥️ + Parsec** и авто-применением в системный `hosts`.
+            - **⭐ Отдельный набор Parsec и 60 наборов Hosts (+26 новых):** `Parsec (Удалённый ПК и кооп)` вынесен из скрытых списков в отдельный набор в игровой категории, а готовая база расширена с 34 до **60** проверенных наборов из GeoHide / malw без `0.0.0.0` (Google Flow / Stitch / NotebookLM, ElevenMusic, OpenAI Arena / Search CDN, Anthropic Console/MCP, JetBrains Space, Autodesk/CGTrader/Yeggi, DeepL Pro, Windsurf/Trae, Deezer HiFi, Supercell Store/ID, Xbox Design Lab, ProMods/MiSTer FPGA, Tuta, FMHY, iPerf3/DNS Speedtest, Xiaomi EU, Dyson, Windguru, Bike24/Bike-Components и др.) + фильтр `✨ Новинки (26)`.
+            - Плюс всё из `v1.0.35–v1.0.37`: автоприменение тумблеров маршрутизации без лишних кнопок, выбор туннеля WARP в 1 клик, кнопка уведомлений 🔔 «Что нового» и плавный снег / трактор до 240 Гц VSync.
           files: |
             ZapretBridge.exe
             ZapretBridge_Setup.exe
